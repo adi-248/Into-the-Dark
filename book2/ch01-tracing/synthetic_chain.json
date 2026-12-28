@@ -1,0 +1,24 @@
+{
+  "note": "Entirely invented data for teaching. Not real addresses, people or transactions.",
+  "labels": {
+    "addr_EXCH_deposit_7": "ExampleExchange (regulated, KYC)",
+    "addr_MARKET_hot": "Example Market hot wallet (seized server)"
+  },
+  "transactions": [
+    {"txid": "tx1", "time": 1,
+     "inputs": [{"address": "addr_buyer_A", "amount": 1.4}, {"address": "addr_buyer_B", "amount": 0.7}],
+     "outputs": [{"address": "addr_MARKET_hot", "amount": 2.0}, {"address": "addr_buyer_change1", "amount": 0.1}]},
+    {"txid": "tx2", "time": 2,
+     "inputs": [{"address": "addr_MARKET_hot", "amount": 2.0}, {"address": "addr_MARKET_hot2", "amount": 5.0}],
+     "outputs": [{"address": "addr_vendor_1", "amount": 6.5}, {"address": "addr_MARKET_change", "amount": 0.5}]},
+    {"txid": "tx3", "time": 3,
+     "inputs": [{"address": "addr_vendor_1", "amount": 6.5}],
+     "outputs": [{"address": "addr_mule_1", "amount": 3.0}, {"address": "addr_vendor_change", "amount": 3.47}]},
+    {"txid": "tx4", "time": 4,
+     "inputs": [{"address": "addr_mule_1", "amount": 3.0}],
+     "outputs": [{"address": "addr_EXCH_deposit_7", "amount": 2.9}, {"address": "addr_mule_fee", "amount": 0.1}]},
+    {"txid": "tx5", "time": 5,
+     "inputs": [{"address": "addr_vendor_change", "amount": 3.47}],
+     "outputs": [{"address": "addr_unknown_wallet", "amount": 3.4}, {"address": "addr_fee", "amount": 0.07}]}
+  ]
+}
